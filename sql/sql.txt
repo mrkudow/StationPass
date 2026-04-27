@@ -1,0 +1,3 @@
+CREATE TABLE users (uId VARCHAR(32), uPv int default "100", uPe int default "100", uMoney int default "100")
+CREATE TABLE activite (actId VARCHAR(32), actXp int default "0")
+CREATE TABLE guild (gId varchar(32))
